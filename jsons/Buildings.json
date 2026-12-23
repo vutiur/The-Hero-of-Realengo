@@ -1,0 +1,721 @@
+[
+ {
+  "name": "Palácio de Realengo",
+  "replaces": "Palace",
+  "uniqueTo": "Realengo",
+  "cost": 0,
+  "maintenance": 0,
+  "uniques": [
+   "Indicates the capital city"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Palácio destruído quando o regente Leo Dias declarou guerra contra o próprio exército; só Diogo e a mãe Sandra sobreviveram."
+   },
+   {
+    "text": "Na página Realengo Hero da wiki: ca para ele. Leo Dias foi um mal regente, seu projeto de governo envolvia declarar guerra contra o próprio exército para destruir a porra toda. O exército respondeu e destruindo o Palácio de Realengo, casa da dinastia Defunto. Todos os Membros de sua família foram massacrados pelo antes leal exercito. Exceto por Diogo e sua Mãe, Sandra, que o ajudara a esconder o menino. Sandra Defunto escondeu o herdeiro em uma caverna de uma floresta por 6 anos até sua maioridade para tentar voltar a Realengo como De Jure Imperador. Ao chegar na praça publica, Diogo foi preso pelos militares. Scout Autterwit"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha nacional. Custo 0, manutenção 0, exclusiva de Realengo. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "production": 3,
+  "science": 3,
+  "gold": 3,
+  "culture": 1,
+  "isNationalWonder": true,
+  "quote": "Palácio destruído quando o regente Leo Dias declarou guerra contra o próprio exército; só Diogo e a mãe Sandra sobreviveram."
+ },
+ {
+  "name": "Mosteiro Mercantil",
+  "replaces": "Market",
+  "uniqueTo": "Realengo",
+  "cost": 110,
+  "maintenance": 0,
+  "uniques": [
+   "[+25]% [Gold] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Mosteiro fundado por São Sergez, famoso pelo sucesso comercial, conhecido como Os Mestres do Capitalismo. Objetivo: lucro."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 110, manutenção 0, exclusiva de Realengo. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "gold": 3,
+  "requiredTech": "Currency"
+ },
+ {
+  "name": "Arena do Torneio",
+  "replaces": "Colosseum",
+  "uniqueTo": "Império Romário",
+  "cost": 110,
+  "maintenance": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Arena do torneio mortal que escolheu Axel Homero como primeiro líder do Império Romário em 360 d.C."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 110, manutenção 1, exclusiva de Império Romário. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "happiness": 3,
+  "requiredTech": "Construction"
+ },
+ {
+  "name": "Laboratório Fallout",
+  "replaces": "University",
+  "uniqueTo": "Terra Bola",
+  "cost": 180,
+  "maintenance": 2,
+  "uniques": [
+   "[+33]% [Science] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Onde Napoleon fez longas pesquisas e muitos testes falhos até criar as Fallout Beasts."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 180, manutenção 2, exclusiva de Terra Bola. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "science": 4,
+  "requiredTech": "Education"
+ },
+ {
+  "name": "Feitoria Pirata",
+  "replaces": "Harbor",
+  "uniqueTo": "Brasil",
+  "cost": 130,
+  "maintenance": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Feitoria estabelecida no sul de Madagascar em 1472, antes de a ilha virar Brasil em 1500."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 130, manutenção 1, exclusiva de Brasil. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "gold": 2,
+  "production": 1,
+  "requiredTech": "Compass"
+ },
+ {
+  "name": "Salão Eleitoral",
+  "replaces": "Courthouse",
+  "uniqueTo": "Noruega",
+  "cost": 120,
+  "maintenance": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Onde as famílias eleitoras Forbrytelse, Torget, Realenhelt e Quasperkinson votavam na monarquia eleitoral norueguesa."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 120, manutenção 1, exclusiva de Noruega. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "happiness": 2,
+  "culture": 2,
+  "requiredTech": "Mathematics"
+ },
+ {
+  "name": "Forja da Engenharia Mágica",
+  "replaces": "Workshop",
+  "uniqueTo": "Xboxquistão",
+  "cost": 110,
+  "maintenance": 1,
+  "uniques": [
+   "[+15]% [Production] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "O Xboxquistão deixou a criação da engenharia mágica entre suas grandes descobertas, junto da pizza e da primeira arma de fogo."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 110, manutenção 1, exclusiva de Xboxquistão. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "production": 3,
+  "science": 1,
+  "requiredTech": "Metal Casting"
+ },
+ {
+  "name": "Coliseu da Gama",
+  "replaces": "Colosseum",
+  "uniqueTo": "Estado Romano",
+  "cost": 110,
+  "maintenance": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Sob o Coliseu da Gama eram enterrados os salvacionistas sacrificados diariamente pela ASMR de Humberto Salvação."
+   },
+   {
+    "text": "Na página Humberto Salvação da wiki: ano e em derrota dos membros da fé ancestral, principalmente os Salvacionistas. Todos os dias do ano 1 salvacionista era sacrificado no altar e seu corpo era enterrado em baixo do Coliseu da Gama."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 110, manutenção 1, exclusiva de Estado Romano. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "happiness": 3,
+  "faith": 1,
+  "requiredTech": "Construction"
+ },
+ {
+  "name": "Fábrica de Cascádia",
+  "replaces": "Factory",
+  "uniqueTo": "Império Robótico",
+  "cost": 320,
+  "maintenance": 3,
+  "uniques": [
+   "[+15]% [Production] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Em 3314 as máquinas da Cascádia começaram a falhar e, no dia 13, rebelaram-se, matando operadores de fábrica."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 320, manutenção 3, exclusiva de Império Robótico. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "production": 5,
+  "science": 2,
+  "requiredTech": "Industrialization"
+ },
+ {
+  "name": "Fábrica Bora Baby",
+  "replaces": "Factory",
+  "uniqueTo": "Ultra Estados",
+  "cost": 300,
+  "maintenance": 2,
+  "uniques": [
+   "[+15]% [Production] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Marca criada por Steve Wonderful em 1832; em 1923 representava 12% do PIB ultra americano. Nacionalizada em 2012 no Departamento do Humor."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 300, manutenção 2, exclusiva de Ultra Estados. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "production": 4,
+  "gold": 2,
+  "requiredTech": "Industrialization"
+ },
+ {
+  "name": "Cassino de Las Venturas",
+  "replaces": "Bank",
+  "uniqueTo": "San Andreas",
+  "cost": 220,
+  "maintenance": 0,
+  "uniques": [
+   "[+25]% [Gold] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Las Venturas virou a cidade mais populosa do mundo com o ouro e o lítio em 1930."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 220, manutenção 0, exclusiva de San Andreas. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "gold": 5,
+  "requiredTech": "Banking"
+ },
+ {
+  "name": "Academia de Caixa Prego",
+  "replaces": "University",
+  "uniqueTo": "Caixa Prego",
+  "cost": 170,
+  "maintenance": 2,
+  "uniques": [
+   "[+33]% [Science] [in this city]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Filósofos e artistas que chegaram a Caixa Prego foram extintos por volta de 200 d.C.; a academia revive essa tradição."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 170, manutenção 2, exclusiva de Caixa Prego. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "science": 4,
+  "culture": 1,
+  "requiredTech": "Education"
+ },
+ {
+  "name": "Castelo de Manchester",
+  "replaces": "Castle",
+  "uniqueTo": "Novo Reino Britânico",
+  "cost": 180,
+  "maintenance": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Base de Charleston II e capital do Novo Reino Britânico na Ilha de Albion."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Prédio. Custo 180, manutenção 1, exclusiva de Novo Reino Britânico. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "culture": 2,
+  "happiness": 1,
+  "requiredTech": "Chivalry"
+ },
+ {
+  "name": "Rua Lendária da Salvação",
+  "isWonder": true,
+  "isNationalWonder": false,
+  "requiredTech": "Theology",
+  "cost": 800,
+  "maintenance": 2,
+  "production": 5,
+  "gold": 0,
+  "science": 0,
+  "culture": 4,
+  "uniques": [
+   "[+15]% production when constructing [All] wonders [in all cities]",
+   "Triggers a [Conquista: Rua Lendária] event"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A rua lendária até a salvação, do título da wiki."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha. Custo 800, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Calabouço da Torre de Xandria",
+  "isWonder": true,
+  "isNationalWonder": false,
+  "requiredTech": "Engineering",
+  "cost": 700,
+  "maintenance": 2,
+  "production": 0,
+  "gold": 4,
+  "science": 3,
+  "culture": 2,
+  "uniques": [
+   "[+25]% [Gold] [in this city]",
+   "Triggers a [Conquista: Torre de Xandria] event"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Calabouço de 4 áreas protegido pelos Black Brothers, só Mano Jesus Cristo chegou ao fim."
+   },
+   {
+    "text": "Na página Black Brothers da wiki: riquezas que tem na Torre tem características diversas, como a espada de Xandão, que teoricamente não pode ser defendida. Os Black Brother são um grupo de entidades que protegem o calabouço da Torre de Xandria. Eles não são hostis a humanos bem intencionados que desejam pesquisar as camadas mais superficiais do calabouço, agora, para com os que desejam furtar o calabouço ou causar dano a outros indivíduos como outros membros dos Black Brothers. No térreo apenas um Black Brother mantem a segurança. Ele ataca imediatamente criminosos e pessoas que considera mal. Devido a sua força descomunal e s"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha. Custo 700, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Coliseu da Gama Maior",
+  "isWonder": true,
+  "isNationalWonder": false,
+  "requiredTech": "Construction",
+  "cost": 650,
+  "maintenance": 2,
+  "production": 0,
+  "gold": 0,
+  "science": 0,
+  "culture": 5,
+  "uniques": [
+   "[+1 Happiness] from [Colosseum] buildings [in all cities]"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Coliseu de Roma, sob o qual eram enterrados os sacrificados da ASMR."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha. Custo 650, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Sede da GOC",
+  "isWonder": false,
+  "isNationalWonder": true,
+  "requiredTech": "Banking",
+  "cost": 500,
+  "maintenance": 2,
+  "production": 0,
+  "gold": 6,
+  "science": 2,
+  "culture": 0,
+  "uniques": [
+   "[+2 Gold] from each Trade Route"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Organização dos Cafetões Globais, fundada pela Aliança do Trabalho Primordial e pelo Café Institute."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha nacional. Custo 500, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Laboratório Chumbo Labs",
+  "isWonder": false,
+  "isNationalWonder": true,
+  "requiredTech": "Scientific Theory",
+  "cost": 550,
+  "maintenance": 2,
+  "production": 0,
+  "gold": 0,
+  "science": 6,
+  "culture": 0,
+  "uniques": [
+   "[+33]% [Science] [in this city]"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Laboratório militar bretônico."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha nacional. Custo 550, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Fábrica Ultra Fathers",
+  "isWonder": false,
+  "isNationalWonder": true,
+  "requiredTech": "Industrialization",
+  "cost": 550,
+  "maintenance": 2,
+  "production": 3,
+  "gold": 5,
+  "science": 0,
+  "culture": 0,
+  "uniques": [
+   "[+25]% [Gold] [in this city]"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Empresa de leite paterno que dominava 63% do mercado global de laticínios em 2050."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha nacional. Custo 550, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Arena Batalha Gamer",
+  "isWonder": true,
+  "isNationalWonder": false,
+  "requiredTech": "Batalha Gamer",
+  "cost": 1000,
+  "maintenance": 2,
+  "production": 0,
+  "gold": 4,
+  "science": 4,
+  "culture": 6,
+  "uniques": [
+   "[+20]% Strength <when attacking>",
+   "Triggers a [Conquista: Batalha Gamer] event"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Maravilha da era Batalha Gamer."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha. Custo 1000, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Nave Código Fonte",
+  "isWonder": true,
+  "isNationalWonder": false,
+  "requiredTech": "Código Fonte",
+  "cost": 1200,
+  "maintenance": 2,
+  "production": 5,
+  "gold": 0,
+  "science": 8,
+  "culture": 0,
+  "uniques": [
+   "[+15]% [Production] [in all cities]",
+   "Triggers a [Conquista: Código Fonte] event"
+  ],
+  "quote": "Quando a seriedade passa dos limites.",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A nave que virou O Martelo de Deus na época espacial."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Maravilha. Custo 1200, manutenção 2. Constrói onde o bônus dela conversa com a cidade, capital e cidade de produção rendem mais."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ }
+]

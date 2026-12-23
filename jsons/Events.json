@@ -1,0 +1,170 @@
+[
+ {
+  "name": "Conquista: Rua Lendária",
+  "text": "Conquista desbloqueada: Rua Lendária da Salvação de pé. Quando a seriedade passa dos limites, a rua vira maravilha.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Seguir pela rua",
+    "uniques": [
+     "Gain [100] [Gold]"
+    ]
+   },
+   {
+    "text": "Rezar na rua",
+    "uniques": [
+     "Gain [50] [Faith]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Rua Lendária da Salvação de pé. Quando a seriedade passa dos limites, a rua vira maravilha."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Debate God",
+  "text": "Conquista desbloqueada: Debate God pesquisado. Debate cósmico entre divindades, agora com plateia.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Vencer o debate",
+    "uniques": [
+     "Gain [100] [Culture]"
+    ]
+   },
+   {
+    "text": "Pedir bis",
+    "uniques": [
+     "Gain [50] [Science]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Debate God pesquisado. Debate cósmico entre divindades, agora com plateia."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Código Fonte",
+  "text": "Conquista desbloqueada: Código Fonte aberto. A Nave Código Fonte espera no hangar da lore.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Compilar a lenda",
+    "uniques": [
+     "Gain [100] [Science]"
+    ]
+   },
+   {
+    "text": "Vender o código",
+    "uniques": [
+     "Gain [100] [Gold]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Código Fonte aberto. A Nave Código Fonte espera no hangar da lore."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Batalha Gamer",
+  "text": "Conquista desbloqueada: Batalha Gamer. Arena cheia, torneio mortal e ninguém sério.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Entrar na arena",
+    "uniques": [
+     "Gain [50] [Culture]"
+    ]
+   },
+   {
+    "text": "Apostar no campeão",
+    "uniques": [
+     "Gain [75] [Gold]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Batalha Gamer. Arena cheia, torneio mortal e ninguém sério."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Era dos Crias",
+  "text": "Conquista desbloqueada: A Era dos Crias fechada. Animalum Supremum, salvacionismo e Post Bellum Pax no mesmo ramo.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Celebrar com os crias",
+    "uniques": [
+     "Gain [75] [Culture]"
+    ]
+   },
+   {
+    "text": "Descansar na paz",
+    "uniques": [
+     "Gain [50] [Faith]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: A Era dos Crias fechada. Animalum Supremum, salvacionismo e Post Bellum Pax no mesmo ramo."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Torre de Xandria",
+  "text": "Conquista desbloqueada: Calabouço da Torre de Xandria explorado. Só Mano Jesus Cristo entrou na quarta área.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Sair com o tesouro",
+    "uniques": [
+     "Gain [125] [Gold]"
+    ]
+   },
+   {
+    "text": "Respeitar os Black Brothers",
+    "uniques": [
+     "Gain [50] [Faith]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Calabouço da Torre de Xandria explorado. Só Mano Jesus Cristo entrou na quarta área."
+   }
+  ]
+ },
+ {
+  "name": "Conquista: Projeto FOB",
+  "text": "Conquista desbloqueada: Projeto FOB. Fall Out Beasts criadas após longas pesquisas e muitos testes falhos.",
+  "presentation": "Alert",
+  "choices": [
+   {
+    "text": "Soltar as bestas",
+    "uniques": [
+     "Gain [50] [Science]"
+    ]
+   },
+   {
+    "text": "Conter a radiação",
+    "uniques": [
+     "Gain [50] [Gold]"
+    ]
+   }
+  ],
+  "civilopediaText": [
+   {
+    "text": "Conquista desbloqueada: Projeto FOB. Fall Out Beasts criadas após longas pesquisas e muitos testes falhos."
+   }
+  ]
+ }
+]

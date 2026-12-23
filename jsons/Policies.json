@@ -1,0 +1,363 @@
+[
+ {
+  "name": "A Era dos Crias",
+  "era": "Medieval era",
+  "uniques": [
+   "[+1 Culture] from [Monument] buildings [in all cities]"
+  ],
+  "policies": [
+   {
+    "name": "Animalum Supremum",
+    "row": 1,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "Units ignore terrain costs when moving into any tile with Hills"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Animalum Supremum, política do ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Salvacionismo",
+    "row": 1,
+    "column": 3,
+    "requires": [],
+    "uniques": [
+     "[+2 Faith] from [Shrine] buildings [in all cities]"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Salvacionismo, política do ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Mosteiro Mercantil",
+    "row": 2,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "[+2 Gold] from each Trade Route"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Mosteiro Mercantil, política do ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Marcha sobre Roma",
+    "row": 2,
+    "column": 3,
+    "requires": [],
+    "uniques": [
+     "[+20]% Strength <when fighting in [Enemy Land] tiles>"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Marcha sobre Roma, política do ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Post Bellum Pax",
+    "row": 3,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "[-25]% maintenance costs"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Post Bellum Pax, política do ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "A Era dos Crias Complete",
+    "uniques": [
+     "[+15]% production when constructing [All] wonders [in all cities]",
+     "[+1 Happiness] from [Colosseum] buildings [in all cities]",
+     "Triggers a [Conquista: Era dos Crias] event"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Fecha o ramo A Era dos Crias. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   }
+  ],
+  "priorities": {
+   "Neutral": 10,
+   "Cultural": 10,
+   "Diplomatic": 5,
+   "Domination": 10,
+   "Scientific": 10
+  },
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Ramo de políticas A Era dos Crias, da wiki The Hero of Realengo. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+   }
+  ]
+ },
+ {
+  "name": "Batalha Gamer",
+  "era": "Information era",
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "policies": [
+   {
+    "name": "Projeto Andreas",
+    "row": 1,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "[+15]% [Production] [in all cities]"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Projeto Andreas, política do ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Guerra das Fronteiras",
+    "row": 1,
+    "column": 3,
+    "requires": [],
+    "uniques": [
+     "[+20]% Strength <when fighting in [Friendly Land] tiles>"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Guerra das Fronteiras, política do ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Revolução Robótica",
+    "row": 2,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "[+1 Science] from [Factory] buildings [in all cities]"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Revolução Robótica, política do ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Corrida do Ouro e do Lítio",
+    "row": 2,
+    "column": 3,
+    "requires": [],
+    "uniques": [
+     "[+2 Gold] from each Trade Route"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Corrida do Ouro e do Lítio, política do ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Liga do Zap",
+    "row": 3,
+    "column": 1,
+    "requires": [],
+    "uniques": [
+     "[+15]% Strength <when attacking>"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Liga do Zap, política do ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   },
+   {
+    "name": "Batalha Gamer Complete",
+    "uniques": [
+     "[+20]% Strength <when attacking>",
+     "[-25]% maintenance costs"
+    ],
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Fecha o ramo Batalha Gamer. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+     }
+    ]
+   }
+  ],
+  "priorities": {
+   "Neutral": 10,
+   "Cultural": 10,
+   "Diplomatic": 5,
+   "Domination": 10,
+   "Scientific": 10
+  },
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Ramo de políticas Batalha Gamer, da wiki The Hero of Realengo. Ramo ligado às eras nomeadas da história: A Era dos Crias e Batalha Gamer são os nomes que a própria wiki dá pros seus tempos e torneios."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Política de ramo próprio do mod. Fecha o ramo pra pegar o bônus final, mistura com o ramo padrão que combina com tua vitória."
+   }
+  ]
+ }
+]

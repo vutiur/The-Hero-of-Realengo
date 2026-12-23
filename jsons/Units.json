@@ -1,0 +1,905 @@
+[
+ {
+  "name": "Legio Luxuriae",
+  "unitType": "Sword",
+  "replaces": "Swordsman",
+  "uniqueTo": "Realengo",
+  "movement": 2,
+  "strength": 16,
+  "cost": 90,
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Legião realenga fundada por Thiagus Defunto, encarregada de destruir exércitos regípcios. Ficou tão infame que Luxuria virou palavra para sexo. Nos tempos modernos ajuda a treinar prostitutas contra a SCP."
+   },
+   {
+    "text": "Na página GOC da wiki: é santa e deve ser feito para a multiplicação da população humana. No século 17, condenada a uma heresia, continuaram trabalhando pelas sombras para aumentar a população global. - Legio Luxuriae - Uma legião de Realengo fundada por Thiagus Defunto, imperador de Realengo. Eles tinham a responsabilidade de destruir exércitos regípcios. A legião foi exilada para os cantos do mundo por ter pilhado e estuprado cidades inteiras. Os Legio Luxuriae foi tão infame que Luxuria virou uma palavra que significa sexo. Nos tempos modernos eles ajudam prostitutas a treinar militarmente para lutar contra os SC"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 16, movimento 2, custo 90, exclusiva de Realengo, substitui Swordsman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Iron Working",
+  "upgradesTo": "Longswordsman"
+ },
+ {
+  "name": "Campeão do Torneio",
+  "unitType": "Sword",
+  "replaces": "Warrior",
+  "uniqueTo": "Império Romário",
+  "movement": 2,
+  "strength": 10,
+  "cost": 45,
+  "uniques": [
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "No torneio mortal romário, cada tribo escolhia um guerreiro para lutar até a morte, e o sobrevivente seria o líder do Império. O ganhador foi Axel Homero."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 10, movimento 2, custo 45, exclusiva de Império Romário, substitui Warrior. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "upgradesTo": "Swordsman"
+ },
+ {
+  "name": "Fallout Beast",
+  "unitType": "Armored",
+  "replaces": "Tank",
+  "uniqueTo": "Terra Bola",
+  "movement": 4,
+  "strength": 55,
+  "cost": 380,
+  "uniques": [
+   "Ignores Zone of Control",
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Bestas de fallout criadas por Napoleon após longas pesquisas, usadas pela 22ª Divisão Furry na supressão de fogo, com poças de radiação a seu favor. Robert Aidsteam reivindica ter criado os Fallout Beasts."
+   },
+   {
+    "text": "Na página 22ª Divisão Furry da wiki:  a invasão do Segundo Império Mengão e uma posição segura no combate na Ásia. A velocidade é a principal doutrina foi a velocidade de suas tropas e a supressão de fogo inimigo com Fallout Beasts e a utilização das poças de radiação em seu favor. A Conquista do Mengão A conquista da cidade do flamengo e a morte do Imperador deixou uma falta de autoridade central e todos as províncias declararam independência do filho do imperador que se refugiou no Estado Mao que bem recebeu o antigo rival contra as forças furrys. A divisão tentou atacar o Estado Mao, mas suas montanhas fortificadas na fronteir"
+   },
+   {
+    "text": "Na página Robert Aidsteam da wiki: de imortalidade. Utilizando de conhecimentos arcanos proibidos e muita maconha, um anim al poderia nunca morrer de velhice. Guerra Fauno-Mecanica Precisa escrever que ele criou os fallout beast :) 😝😝😝(❁´◡`❁)╰(*°▽°*)╯—©¶⁔⁀⁒"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 55, movimento 4, custo 380, exclusiva de Terra Bola, substitui Tank. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Combustion",
+  "upgradesTo": "Modern Armor"
+ },
+ {
+  "name": "Pirata do Conselho",
+  "unitType": "Melee Water",
+  "replaces": "Caravel",
+  "uniqueTo": "Brasil",
+  "movement": 5,
+  "strength": 22,
+  "cost": 130,
+  "uniques": [
+   "[+1] Movement",
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Piratas da Ilha Brasil, sociedade anárquica governada na base da força. Rivais de Bretonha, mercantes e não piratas."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 22, movimento 5, custo 130, exclusiva de Brasil, substitui Caravel. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Astronomy",
+  "upgradesTo": "Ironclad"
+ },
+ {
+  "name": "Corintiano",
+  "unitType": "Mounted",
+  "replaces": "Knight",
+  "uniqueTo": "Noruega",
+  "movement": 4,
+  "strength": 22,
+  "cost": 140,
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Os Corinthians, mercenários noruegueses criados em 516. O líder corintiano desempatava as votações das famílias eleitoras."
+   },
+   {
+    "text": "Na página Harold Stormson da wiki: O Maior Corintiano Governo do Maior Corintiano --- --- O Maior Corintiano Suditos Corintianos, Reis da Finlandia, Götlan e Sâmia Amigavel Escandinavos Hostil Romário Reputação O Maior Corintiano Artifatos Byrônio Quasperista Harold Stormson (1002-1098), filho de Storm Samsungson nobre norueguês, teve uma infância boa, aprendendo com seu pai como organizar um estado e como manter um exército. Quando seu pai morreu abruptament"
+   },
+   {
+    "text": "Na página Noruega da wiki: Alt for Norge --- --- Lider Monarquia Eleitoral Membros importantes Corintianos Localização Escandinava e Pomerânia Reino Eleitoral da Noruega *Hino Nacional: Escravinha Sexual* Rival Império Romário Aliados Finlândia e Sámia A região da escandinava foi populada primeiramente em 500 A.C. Quando algumas tribos germânicas foram expulsas da região pelos sværeis, que habitavam a Pomerânia. Ao chegar lá encontraram recursos importantes e se dividiram em novas tribos e viveram espalhados e"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 22, movimento 4, custo 140, exclusiva de Noruega, substitui Knight. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Chivalry",
+  "upgradesTo": "Cavalry"
+ },
+ {
+  "name": "Black Demon",
+  "unitType": "Gunpowder",
+  "replaces": "Musketman",
+  "uniqueTo": "Xboxquistão",
+  "movement": 2,
+  "strength": 28,
+  "cost": 170,
+  "uniques": [
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Black Demon é personagem da wiki citado nas páginas do Xboxquistão e entre os artigos importantes da página principal."
+   },
+   {
+    "text": "Na página Black Demon da wiki: Black Demon --- --- Black Demon Nome Black Tipo de fera Astrofera Forma de ameaça TE Descobridor/primeiro responsavel Jake Blake Quantidade de mortes Desconhecido Resistencia a exorção Impossivel Grau de inteligencia Alta *Desenho feito por Amanda Blake* O avistamento de Black Demon é um evento onde o individuo começa a ver um alienígena o observando a distancia. Nas primeiras horas o Black Demon não parece nada a nã"
+   },
+   {
+    "text": "Na página Disc Prime da wiki: O Inimigo da Nobreza --- --- Disc, o Vingador Hostil Realengo, Black Demon Estado atual Deitado no Deserto Artifatos Espada Santa (quebrada) A Falacia Discordius \"Disc\" Jagerman era um lutador de rua. Ele tinha conhecimento avançado sobre diversos tipos de lutas marciais. Um dia, Disc acabou ganhando um torneio de luta realengista, mas o Silver Saint, o organizador do torneio, achou que ele estava trapaceando. O Silver denuncia Disc ao Juiz de Culentus, cidade no norte da Itália"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 28, movimento 2, custo 170, exclusiva de Xboxquistão, substitui Musketman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Gunpowder",
+  "upgradesTo": "Rifleman"
+ },
+ {
+  "name": "Legionário da ASMR",
+  "unitType": "Sword",
+  "replaces": "Swordsman",
+  "uniqueTo": "Estado Romano",
+  "movement": 2,
+  "strength": 16,
+  "cost": 90,
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A Altíssima Sociedade Misteriosa de Roma, fundada por Humberto Salvação, exigia sacrifícios humanos diários no altar sob o Coliseu da Gama."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 16, movimento 2, custo 90, exclusiva de Estado Romano, substitui Swordsman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Iron Working",
+  "upgradesTo": "Longswordsman"
+ },
+ {
+  "name": "Boneco Biluteteia",
+  "unitType": "Armored",
+  "replaces": "Tank",
+  "uniqueTo": "Império Robótico",
+  "movement": 4,
+  "strength": 58,
+  "cost": 400,
+  "uniques": [
+   "Ignores Zone of Control"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Boneco aliado da 22ª Divisão que em 2013 lutou ao lado do Japão na Guerra das Fronteiras, segundo a wiki. Aqui serve às máquinas do Império Robótico."
+   },
+   {
+    "text": "Na página Boneco Biluteteia da wiki: Origem: --- --- Boneco Biluteteia Nome inteiro Biluteteia Bonecoides Dollson Etnia Boneco Subordinado á Nabunda nada Hostilidades A Gangue dos Bonecos do Extermínio, Clã da Cabeça Artefatos A Granada Tóxica O Escudo de Damião A Shotgun Explosiva O CD Infinito dos Aviões do Forró O Chapéu de Matança A Lança Negra O Amolento da Eternidade Boneco Biruteteia foi criado por Leopold OddLine Gravely Liderus em 1632 com o objetivo de ser um"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 58, movimento 4, custo 400, exclusiva de Império Robótico, substitui Tank. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Combustion",
+  "upgradesTo": "Modern Armor"
+ },
+ {
+  "name": "Tanque Bora Baby",
+  "unitType": "Armored",
+  "replaces": "Tank",
+  "uniqueTo": "Ultra Estados",
+  "movement": 4,
+  "strength": 55,
+  "cost": 360,
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A Bora Baby, marca de brinquedos bélicos dos Ultra Estados, criou os primeiros tanques americanos no Projeto Andreas durante a Velha Guerra."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 55, movimento 4, custo 360, exclusiva de Ultra Estados, substitui Tank. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Combustion",
+  "upgradesTo": "Modern Armor"
+ },
+ {
+  "name": "Herói da Liga do Zap",
+  "unitType": "Gunpowder",
+  "replaces": "Rifleman",
+  "uniqueTo": "San Andreas",
+  "movement": 2,
+  "strength": 36,
+  "cost": 220,
+  "uniques": [
+   "[+20]% Strength <when fighting in [Friendly Land] tiles>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A Liga do Zap, grupo de super-heróis mercenários de San Andreas fundado em 1856 para combater a GTA, lema Vem de Zap."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 36, movimento 2, custo 220, exclusiva de San Andreas, substitui Rifleman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Rifling",
+  "upgradesTo": "Great War Infantry"
+ },
+ {
+  "name": "Guarda de Percies",
+  "unitType": "Spearman",
+  "replaces": "Pikeman",
+  "uniqueTo": "Caixa Prego",
+  "movement": 2,
+  "strength": 18,
+  "cost": 100,
+  "uniques": [
+   "[+25]% Strength <when defending>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Guarda da colônia de Caixa Prego, leal a Percies Dunkeld e depois a Diogo durante a ditadura de Autterwitt."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 18, movimento 2, custo 100, exclusiva de Caixa Prego, substitui Pikeman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Civil Service",
+  "upgradesTo": "Lancer"
+ },
+ {
+  "name": "Cavaleiro de Albion",
+  "unitType": "Mounted",
+  "replaces": "Knight",
+  "uniqueTo": "Novo Reino Britânico",
+  "movement": 4,
+  "strength": 23,
+  "cost": 145,
+  "uniques": [
+   "[+15]% Strength <when defending>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Nobres e facções reunidos por Charleston II para tomar a Ilha de Albion, com base em Manchester."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 23, movimento 4, custo 145, exclusiva de Novo Reino Britânico, substitui Knight. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Chivalry",
+  "upgradesTo": "Cavalry"
+ },
+ {
+  "name": "Jaqueline Ali",
+  "unitType": "Gunpowder",
+  "replaces": "Rifleman",
+  "uniqueTo": "Realengo",
+  "movement": 2,
+  "strength": 38,
+  "cost": 240,
+  "uniques": [
+   "[+25]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Jaqueline Ali, a Gravider, heroína citada entre os artigos importantes da wiki, inimiga dos Maléficos do esgoto da Paraíba."
+   },
+   {
+    "text": "Na página Angelo V da wiki: odas as Gravidas do Mundo. Em sua batalha contra o Luang Cheng Wang, O Destruidor das Gravidas. Depois de Sua derrota em um X1 contra Luang, Recuou para Paraíba onde encontrou com Jaqueline Ali, A Gravider e Gordon Freeman e os ajudou a derrotar o Lider dos Malevelys e os seguiu até Black Mesa. Ali ele encontrou um PS2 e sem querer trouxe o CJ para o Mundo Real onde o CJ destruiu a Paraíba. Ele tentou lutar contra os exércitos dos Games, mas foi sobrecarregado pelas forças gamingensis. Angelo então se juntou a Jaqueline e Gordon Freeman."
+   },
+   {
+    "text": "Na página Evertown da wiki: Evertown Evertown foi uma cidade fundada pelos descendentes da Jaqueline ali no Pastunistão (Sultanato Mengão nos dias atuais). A Criação A cidade de Evertown foi fundada quando Jacilha Ali, uma descendente de Jaqueline Ali, ao ver um corpo de um gambá morto em cima de um altar. Foi feito para ser uma base militar e passar suprimentos para exércitos próximos. A cidade aumentou muito em população quando uma mina de cobre e ferro foram abertas nas proximidades. A cidade é populada"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 38, movimento 2, custo 240, exclusiva de Realengo, substitui Rifleman. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Rifling",
+  "upgradesTo": "Great War Infantry"
+ },
+ {
+  "name": "22ª Divisão Furry",
+  "unitType": "Gunpowder",
+  "replaces": "Infantry",
+  "uniqueTo": "Terra Bola",
+  "movement": 2,
+  "strength": 75,
+  "cost": 330,
+  "uniques": [
+   "[+1] Movement",
+   "Ignores Zone of Control"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Divisão de elite furry, 89% furries, lema Animalum Supremum, especializada em velocidade e supressão de fogo com Fallout Beasts. Responsável pela operação Plano Vermelho, que tomou a cidade do Flamengo."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 75, movimento 2, custo 330, exclusiva de Terra Bola, substitui Infantry. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "requiredTech": "Plastics",
+  "upgradesTo": "Mechanized Infantry"
+ },
+ {
+  "name": "HAT 99",
+  "unitType": "Armored",
+  "movement": 4,
+  "strength": 80,
+  "cost": 600,
+  "requiredTech": "Fortes Vivos HAT",
+  "uniques": [
+   "Ignores Zone of Control",
+   "[+20]% Strength <when defending>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Veículo blindado dos Fortes Vivos de Voltzfield, parecia uma torre, com artilharia."
+   },
+   {
+    "text": "Na página Os Fortes Vivos de Voltzfield da wiki: uerra das Fronteiras por cientistas e engenheiros de Voltzfield e da Ultra Estados da America. Ele é uma melhora dos tanques usados na Velha Guerra e tem uma arma de artilharia. o HAT 99 ganhou a fama de combate por parecer se muito com uma torre, mesmo com versões futuras tendo menos carcaça sendo desenvolvidas como o HAT Millenium e o HAT 06. Primeiro uso de um Forte Vivo em combate *\"Durante a invasão de Voltzfields, no verão de 1999, 5 divisões romanas e minhas 12 romarias invadiram o sul do Estado de Voltzfield. Encontramos resistência dos americanos e milicias locais. As divisões romaria"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 80, movimento 4, custo 600, exclusiva de Voltzfield. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Voltzfield"
+ },
+ {
+  "name": "HAT Millenium",
+  "unitType": "Armored",
+  "movement": 4,
+  "strength": 95,
+  "cost": 750,
+  "requiredTech": "Batalha Gamer",
+  "uniques": [
+   "Ignores Zone of Control",
+   "[+25]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Versão futura do HAT, depois do HAT 99 da Guerra das Fronteiras."
+   },
+   {
+    "text": "Na página Os Fortes Vivos de Voltzfield da wiki: Guerra e tem uma arma de artilharia. o HAT 99 ganhou a fama de combate por parecer se muito com uma torre, mesmo com versões futuras tendo menos carcaça sendo desenvolvidas como o HAT Millenium e o HAT 06. Primeiro uso de um Forte Vivo em combate *\"Durante a invasão de Voltzfields, no verão de 1999, 5 divisões romanas e minhas 12 romarias invadiram o sul do Estado de Voltzfield. Encontramos resistência dos americanos e milicias locais. As divisões romarias seguiram minha ordem de atacar o sul pelo ultra estado da Cascada e ir até San Andreas, enquanto os romanos tomavam o estado desmilitarizad"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 95, movimento 4, custo 750, exclusiva de Voltzfield. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Voltzfield"
+ },
+ {
+  "name": "Caçador de Demônios",
+  "unitType": "Gunpowder",
+  "movement": 3,
+  "strength": 34,
+  "cost": 220,
+  "requiredTech": "Gunpowder",
+  "uniques": [
+   "[+25]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Caçadores da Comunidade Hospitaleira de Caça a Demônios."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 34, movimento 3, custo 220, exclusiva de CHCD. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "CHCD"
+ },
+ {
+  "name": "Guarda da Santa Torre",
+  "unitType": "Sword",
+  "movement": 2,
+  "strength": 24,
+  "cost": 160,
+  "requiredTech": "Steel",
+  "uniques": [
+   "[+25]% Strength <when defending>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Black Brothers guardam o calabouço da Torre de Xandria em quatro áreas."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 24, movimento 2, custo 160, exclusiva de Black Brothers. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Black Brothers"
+ },
+ {
+  "name": "Robô Dereks",
+  "unitType": "Armored",
+  "movement": 3,
+  "strength": 60,
+  "cost": 420,
+  "requiredTech": "Robotics",
+  "uniques": [
+   "Ignores Zone of Control"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Facção de robôs dos Dereks, de Mano Billy."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 60, movimento 3, custo 420, exclusiva de Dereks. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Dereks"
+ },
+ {
+  "name": "Legião do Crime",
+  "unitType": "Gunpowder",
+  "movement": 3,
+  "strength": 30,
+  "cost": 200,
+  "requiredTech": "Gunpowder",
+  "uniques": [
+   "[+1] Movement"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Organização criminosa global fundada por Joshua Roberts."
+   },
+   {
+    "text": "Na página Gustavo Gostoso da wiki: Skiqq. Ao perder seu emprego ele tirou todo o seu dinheiro do banco para comprar um assassino de aluguel para matar a besta que tinha fugido da cadeia. Depois de uma reunião com a Legião do Crime e a Grand Theft Association. Ele decidiu por contratar um assassino independente que cobrava menos. Gustavo estava tão vidrado em matar Skiqq que decidiu ir junto com o Assassino Fellenwell da Silva. Fellenwell organizou documentos e possíveis rotas que mencionavam a besta do Nairóbi e concluiu que o animal estaria tentando escapar para os Ultra Estados da America. Gustavo comprou um pequeno Jet-ski d"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 30, movimento 3, custo 200, exclusiva de Global Theft Association. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Global Theft Association"
+ },
+ {
+  "name": "Cavaleiro Corintiano",
+  "unitType": "Mounted",
+  "movement": 4,
+  "strength": 26,
+  "cost": 170,
+  "requiredTech": "Chivalry",
+  "uniques": [
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Classe guerreira mercenária da Noruega, criada em 516."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 26, movimento 4, custo 170, exclusiva de Corintianos. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Corintianos"
+ },
+ {
+  "name": "Besta de Fallout Selvagem",
+  "unitType": "Armored",
+  "movement": 4,
+  "strength": 65,
+  "cost": 450,
+  "requiredTech": "Projeto FOB",
+  "uniques": [
+   "Ignores Zone of Control",
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Fall Out Beasts do projeto militar da Terra Bola."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 65, movimento 4, custo 450, exclusiva de Fall Out Beasts. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Fall Out Beasts"
+ },
+ {
+  "name": "Guerreiro do Frete",
+  "unitType": "Sword",
+  "movement": 3,
+  "strength": 20,
+  "cost": 130,
+  "requiredTech": "Iron Working",
+  "uniques": [
+   "[+1] Movement"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Facção heroica dos Quatro Guerreiros do Frete."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 20, movimento 3, custo 130, exclusiva de Os Quatro Guerreiros do Frete. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Os Quatro Guerreiros do Frete"
+ },
+ {
+  "name": "Pirata Tartaruga Negra",
+  "unitType": "Melee Water",
+  "movement": 5,
+  "strength": 26,
+  "cost": 170,
+  "requiredTech": "Astronomy",
+  "uniques": [
+   "[+1] Movement"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "República pirata do capitão Bennigton."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 26, movimento 5, custo 170, exclusiva de Tartarugas Negras. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Tartarugas Negras"
+ },
+ {
+  "name": "Horda Lockmar a Cavalo",
+  "unitType": "Mounted",
+  "movement": 4,
+  "strength": 24,
+  "cost": 150,
+  "requiredTech": "Horseback Riding",
+  "uniques": [
+   "[+20]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Império nômade conquistador de Skanderberg."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 24, movimento 4, custo 150, exclusiva de Horda Lockmar. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ],
+  "uniqueTo": "Horda Lockmar"
+ },
+ {
+  "name": "Soldado da Batalha Gamer",
+  "unitType": "Gunpowder",
+  "movement": 3,
+  "strength": 70,
+  "cost": 500,
+  "requiredTech": "Batalha Gamer",
+  "uniques": [
+   "[+25]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Unidade da era Batalha Gamer, pra qualquer nação que pesquisar a tecnologia."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Unidade de força 70, movimento 3, custo 500. Usa o bônus dela no terreno e no momento que a lore sugere, não joga fora em ataque bobo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ }
+]

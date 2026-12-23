@@ -1,0 +1,97 @@
+[
+ {
+  "name": "Posto da CHCD",
+  "terrainsCanBeBuiltOn": [
+   "Grassland",
+   "Plains",
+   "Desert",
+   "Tundra",
+   "Hill"
+  ],
+  "techRequired": "Construction",
+  "production": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Comunidade Hospitaleira de Caça a Demônios, fundada por Jake Blake."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Melhoria de tile. Constrói em cima do recurso ou do terreno certo e defende, porque melhoria sem unidade perto é presente pro inimigo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Fazenda de Leite Paterno",
+  "terrainsCanBeBuiltOn": [
+   "Grassland",
+   "Plains"
+  ],
+  "techRequired": "Animal Husbandry",
+  "food": 2,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Franquias da Ultra Fathers, inspiradas na Torre de Xandria e nos Black Brothers."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Melhoria de tile. Constrói em cima do recurso ou do terreno certo e defende, porque melhoria sem unidade perto é presente pro inimigo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Arena de Torneio Mortal",
+  "terrainsCanBeBuiltOn": [
+   "Grassland",
+   "Plains",
+   "Desert"
+  ],
+  "techRequired": "Construction",
+  "culture": 1,
+  "production": 1,
+  "uniques": [],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Torneio mortal romário que escolheu Axel Homero como líder do Império."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Melhoria de tile. Constrói em cima do recurso ou do terreno certo e defende, porque melhoria sem unidade perto é presente pro inimigo."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ }
+]

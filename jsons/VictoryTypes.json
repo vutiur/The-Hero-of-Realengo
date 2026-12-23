@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Rua Lendária da Salvação",
+  "victoryScreenHeader": "A rua lendária foi percorrida até o fim.",
+  "victoryString": "Vitória da Rua Lendária: tu construíste a Rua Lendária da Salvação e fechaste o caminho que Diogo Defunto abriu. Quando a seriedade passa dos limites, a salvação vira endereço.",
+  "defeatString": "Derrota: outra civilização percorreu a rua lendária primeiro. Teu verbete continua na wiki, mas a salvação foi de outro.",
+  "milestones": [
+   "Build [Rua Lendária da Salvação]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Vitória de lore: construir a maravilha Rua Lendária da Salvação. É o título da wiki virando condição de vitória."
+   }
+  ]
+ },
+ {
+  "name": "Debate God",
+  "victoryScreenHeader": "O debate cósmico teve vencedor.",
+  "victoryString": "Vitória Debate God: Nave Código Fonte lançada e debate cósmico vencido. As divindades que discutam entre si agora.",
+  "defeatString": "Derrota: outra civilização venceu o Debate God e lançou a Nave Código Fonte. Ficaste só com o argumento.",
+  "milestones": [
+   "Build [Nave Código Fonte]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Vitória de lore: construir a Nave Código Fonte, fim da árvore Código Fonte e Debate God."
+   }
+  ]
+ },
+ {
+  "name": "Era dos Crias e Batalha Gamer",
+  "victoryScreenHeader": "Crias e gamers, enfim, no mesmo império.",
+  "victoryString": "Vitória cultural de lore: A Era dos Crias e Batalha Gamer fechadas. Animalum Supremum de um lado, arena cheia do outro.",
+  "defeatString": "Derrota: outra civilização fechou os dois ramos de lore primeiro. A arena lotou sem ti.",
+  "milestones": [
+   "Complete [2] Policy branches"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Vitória de lore: completar 2 ramos de políticas. Os ramos do mod são A Era dos Crias e Batalha Gamer, mas qualquer ramo conta pro marco do jogo."
+   }
+  ]
+ },
+ {
+  "name": "Salvacionismo Mundial",
+  "victoryScreenHeader": "A fé da rua virou fé do mundo.",
+  "victoryString": "Vitória religiosa de lore: tua religião é maioria nas cidades das grandes civilizações. Salvacionismo, legacionismo ou a fé que tu fundou, a rua venceu.",
+  "defeatString": "Derrota: outra fé virou religião do mundo. A tua ficou como verbete menor do compêndio.",
+  "milestones": [
+   "Become the world religion"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Vitória de lore religiosa, marco padrão do Unciv com texto da wiki."
+   }
+  ]
+ },
+ {
+  "name": "Guerra das Fronteiras Total",
+  "victoryScreenHeader": "Todas as capitais caíram.",
+  "victoryString": "Vitória de dominação de lore: todas as capitais originais são tuas. Nem a Guerra das Fronteiras, de 1958 a 2017, foi tão definitiva.",
+  "defeatString": "Derrota: outra civilização tomou todas as capitais. Tua facção virou nota de rodapé da guerra.",
+  "milestones": [
+   "Capture all capitals"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Vitória de dominação com texto da Guerra das Fronteiras e da Velha Guerra."
+   }
+  ]
+ }
+]

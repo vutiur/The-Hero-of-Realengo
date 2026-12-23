@@ -1,0 +1,229 @@
+[
+ {
+  "columnNumber": 20,
+  "era": "Future era",
+  "techCost": 9000,
+  "buildingCost": 600,
+  "wonderCost": 1200,
+  "techs": [
+   {
+    "name": "Projeto FOB",
+    "row": 2,
+    "prerequisites": [
+     "Plastics"
+    ],
+    "uniques": [
+     "[+15]% Strength <when attacking>",
+     "Triggers a [Conquista: Projeto FOB] event"
+    ],
+    "quote": "Fall Out Beasts, criadas após longas pesquisas e muitos testes falhos.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Projeto militar das Fall Out Beasts da Terra Bola, usadas pela 22ª Divisão Furry com poças de radiação a seu favor."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   },
+   {
+    "name": "Fortes Vivos HAT",
+    "row": 5,
+    "prerequisites": [
+     "Combined Arms"
+    ],
+    "uniques": [],
+    "quote": "O HAT 99 parecia uma torre.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Veículos militares blindados criados na Guerra das Fronteiras por cientistas de Voltzfield e dos EUA, melhoria dos tanques da Velha Guerra com artilharia."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   },
+   {
+    "name": "Engenharia Mágica Aplicada",
+    "row": 8,
+    "prerequisites": [
+     "Electricity"
+    ],
+    "uniques": [
+     "[+15]% [Production] [in all cities]"
+    ],
+    "quote": "A engenharia mágica do Xboxquistão, fundada por Jeff Black em 509.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Tradição do Xboxquistão de Jeff Black, nação fundada em 509 no norte da Rússia."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "columnNumber": 21,
+  "era": "Future era",
+  "techCost": 12000,
+  "buildingCost": 700,
+  "wonderCost": 1400,
+  "techs": [
+   {
+    "name": "Batalha Gamer",
+    "row": 3,
+    "prerequisites": [
+     "Computers",
+     "Projeto FOB"
+    ],
+    "uniques": [
+     "[+20]% Strength <when attacking>",
+     "Triggers a [Conquista: Batalha Gamer] event"
+    ],
+    "quote": "Quando a seriedade passa dos limites.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "A Batalha Gamer, nome de uma das eras da wiki The Hero of Realengo."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   },
+   {
+    "name": "Código Fonte",
+    "row": 6,
+    "prerequisites": [
+     "Robotics",
+     "Fortes Vivos HAT"
+    ],
+    "uniques": [
+     "[+1 Science] from [Factory] buildings [in all cities]",
+     "Triggers a [Conquista: Código Fonte] event"
+    ],
+    "quote": "A nave Código Fonte continuou operante e passou a se chamar O Martelo de Deus.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Na época espacial, os robóticos de Ares se uniram à União da Terra e a nave Código Fonte virou O Martelo de Deus."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   },
+   {
+    "name": "Debate God",
+    "row": 9,
+    "prerequisites": [
+     "Globalization",
+     "Engenharia Mágica Aplicada"
+    ],
+    "uniques": [
+     "[+15]% production when constructing [All] wonders [in all cities]",
+     "Triggers a [Conquista: Debate God] event"
+    ],
+    "quote": "O Império de 18-ARB venceu um debate graças ao Debate God.",
+    "civilopediaText": [
+     {
+      "text": "Na lore",
+      "header": 2
+     },
+     {
+      "text": "Impérios espaciais citados no Debate God: o Império de 18-ARB venceu, Santinsfer McToelvi perdeu 40% da população após recusar a decisão."
+     },
+     {
+      "text": "Era nomeada",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia do fim da árvore, tempo de Batalha Gamer, Código Fonte e Debate God: a era em que a seriedade já passou dos limites faz tempo."
+     },
+     {
+      "text": "Como jogar",
+      "header": 2
+     },
+     {
+      "text": "Tecnologia tardia. Pesquisa quando tua vitória pede o empurrão final, ela destrava o clima das maravilhas e unidades do fim do mod."
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,195 @@
+[
+ {
+  "name": "Lítio",
+  "resourceType": "Strategic",
+  "terrainsCanBeFoundOn": [
+   "Desert",
+   "Hills",
+   "Plains"
+  ],
+  "production": 1,
+  "gold": 2,
+  "improvement": "Mine",
+  "improvementStats": {
+   "production": 1
+  },
+  "revealedBy": "Electricity",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Corrida do Ouro e do Lítio de San Andreas, do Governator Arnold."
+   },
+   {
+    "text": "Na página San Andreas da wiki: lônias. Em 1926 o tratado de Sussex as trezes colônias foram divididas entre os Ultra Estados Americanos e a República de Teótica de Teópolis Em 1930 devido a descoberta de ouro e lítio em Las Venturas, e com isso a cidade de Las Venturas se tornou a cidade mais populada do mundo inteiro. Isso atraiu diversos comerciantes e empresários. A economia da cidade cresceu com a chegada de imigrantes e comerciantes, mas alguns imigrantes não conseguiram trabalhar nas minas de ouro, e esses imigrantes começaram a ficar com fome. A GTA (Grand Theft Association) começou a dar comida em troca de crack e p"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Recurso do mapa. Melhora o tile, conecta na rede e usa o bônus onde a lore colocou ele: lítio e café viram dinheiro, fallout vira problema e arma."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Café",
+  "resourceType": "Luxury",
+  "terrainsCanBeFoundOn": [
+   "Grassland",
+   "Plains",
+   "Jungle"
+  ],
+  "gold": 2,
+  "food": 1,
+  "improvement": "Plantation",
+  "improvementStats": {
+   "gold": 1
+  },
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Café Institute, organização membro da GOC, de Tuliano Café Zé."
+   },
+   {
+    "text": "Na página GOC da wiki: --- --- Global Organization of Cafetões Lema In Brought Sex We Trust Capital Washington Heróis nacionais Café Zé, Café Zé Robotico, Joana Localização Global Hostilidades SCP Principais lideres Joana Forma de governo Organização Secreta Global Organization of Cafetãos Depois da fundação dos SCP, prostitutas de toda America se juntaram e fundaram a Aliança do Trabalho Primordial. Essa aliança foi importante para a defesa inicial contra os Socadores."
+   },
+   {
+    "text": "Na página MELHOR PÁGINA DA WIKI da wiki: m mais historinha que a porra da wiki porém a tifa é gostosa /ᐠ.ꞈ.ᐟ\\ 8. Little Big Planet Jogo de GENTE ESTÚPIDA eu ouvi falar que o criador desse jogo gosta de TOMAR BOSTA LÍQUIDA NO CAFÉ DA MANHÃ as pessoas tem que algemar esses criadores de jogos ୧༼ಠ益ಠ╭∩╮༽ 9. Factorio Jogo Merda Bosta Lixo fezes só GENTE ESTÚPIDA JOGA (ಠ╭╮ಠ) 10. Todo o Resto Fodase os jogos o bagulho é gta gta é bom outros jogos são lixo ೕ(˃̵ᴗ˂̵ ๑) Pelo jeito essa lista foi de fuder né gente ＾ω＾ mas calma ai mini project of human being essa página vai continuar agora com Minha conversa com a MAMÃE MINHA MAMÃE LINDA CONVERSA"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Recurso do mapa. Melhora o tile, conecta na rede e usa o bônus onde a lore colocou ele: lítio e café viram dinheiro, fallout vira problema e arma."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Chumbo",
+  "resourceType": "Strategic",
+  "terrainsCanBeFoundOn": [
+   "Hills",
+   "Desert"
+  ],
+  "production": 2,
+  "improvement": "Mine",
+  "improvementStats": {
+   "production": 1
+  },
+  "revealedBy": "Metal Casting",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Chumbo Labs, laboratório militar bretônico."
+   },
+   {
+    "text": "Na página Chumbo Labs da wiki: Sabios Religiosos Chumbo Labs foi um laboratorio bretonico construido no norte da inglaterra. Ele era um laboratorio especializado em ciencia nuclear e sonica. Neste laboratorio foi criado coisas como; MP3 agressivo, Faca de uranio bluetooth. Maquina da ultra matança e lava louças do mal. Os cientistas que foram contratados para trabalhar eram escolhidos entre os mais intelectuais da bretonha. Um deles era Livre Homem, um cristianista"
+   },
+   {
+    "text": "Na página Horda Lockmar da wiki:  por perto. Os Lotharingas tinham diversos poços, mas os grãos estavam começando a ser escassos. Skanderbeg tentou um assalto no sétimo mês, mas os soldados foram bombardeados com chumbo grosso. Muitos deles morreram no ataque e não conseguiram correr tão rápido pelos efeitos de caganeira causada pela água poluída. Eles continuaram por mais 14 meses, quando os Lotharingos liberaram seu exercito com versões menores da artilharia e atacaram o acampamento. Skanderbeg ordenou a recuada concisa mas seu exército se desorganizou e fugiram para os montes e para as cidades do norte. Skanderbeg fugiu so"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Recurso do mapa. Melhora o tile, conecta na rede e usa o bônus onde a lore colocou ele: lítio e café viram dinheiro, fallout vira problema e arma."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Leite Paterno",
+  "resourceType": "Luxury",
+  "terrainsCanBeFoundOn": [
+   "Grassland",
+   "Plains"
+  ],
+  "food": 2,
+  "gold": 1,
+  "improvement": "Pasture",
+  "improvementStats": {
+   "food": 1
+  },
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "The Ultra Fathers INC, empresa de leite paterno criada em 1912 por Yoakimu Ohara, dominava 63% do mercado global de laticínios em 2050."
+   },
+   {
+    "text": "Na página The Ultra Fathers da wiki: ube Ohara Data de fundação e desformação 1912 - 2064 Localização mundo todo Forma de governo Empresa Multinacional Capital Victoria, CS, USA A Ultra Fathers INC era uma empresa de leite paterno originado nos Ultra Estados em 1912. Ela foi criada por Yoakimu Ohara. A U.F. era conhecida por oferecer leite de diversos mamíferos diferentes incluindo leite de morcego e de cabra-do-novo-mundo. Ela funciona em dois sistemas diferentes, um com demanda e o outro com assinatura. Historia Em 1882, um jovem Yoakimu viria ao mundo. O menino nasceu em uma família rica e poderosa da elite ultra nipônica. Seu"
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Recurso do mapa. Melhora o tile, conecta na rede e usa o bônus onde a lore colocou ele: lítio e café viram dinheiro, fallout vira problema e arma."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ },
+ {
+  "name": "Poça de Fallout",
+  "resourceType": "Strategic",
+  "terrainsCanBeFoundOn": [
+   "Desert",
+   "Plains",
+   "Tundra"
+  ],
+  "production": 1,
+  "science": 1,
+  "improvement": "Mine",
+  "improvementStats": {
+   "science": 1
+  },
+  "revealedBy": "Projeto FOB",
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Poças de radiação usadas a seu favor pela 22ª Divisão Furry com Fallout Beasts."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Recurso do mapa. Melhora o tile, conecta na rede e usa o bônus onde a lore colocou ele: lítio e café viram dinheiro, fallout vira problema e arma."
+   },
+   {
+    "text": "Fonte: wiki The Hero of Realengo e Compêndio Hero of Realengo.",
+    "link": "https://thortlstshoangr.pages.dev"
+   }
+  ]
+ }
+]

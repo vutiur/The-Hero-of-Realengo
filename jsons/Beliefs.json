@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Rua da Salvação",
+  "type": "Pantheon",
+  "uniques": [
+   "[+2 Faith] from [Shrine] buildings [in all cities]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "A rua lendária até a salvação, do Salvacionismo de Realengo. Salvacionismo: fé derivada do primordialismo que adora o Vegetal como divindade máxima, respeita a natureza como sagrada e tem templo principal em Realengo e na França."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Pantheon. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Animalum Supremum",
+  "type": "Pantheon",
+  "uniques": [
+   "[+1 Food] from [Forest] tiles [in all cities]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Lema da 22ª Divisão Furry e da Terra Bola de Napoleão. Lema da 22ª Divisão Furry e doutrina dos animais conscientes da Terra Bola, emancipados depois do êxodo animal de 1753."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Pantheon. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Salvacionismo de Realengo",
+  "type": "Founder",
+  "uniques": [
+   "[+2 Gold] from each Trade Route"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Religião salvacionista do Império de Realengo. Salvacionismo de Realengo, religião do império de Diogo Defunto, com Igreja de Realengo e Igreja da Francia como templos principais."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Founder. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Mitologia Romária",
+  "type": "Founder",
+  "uniques": [
+   "[+15]% Strength <when attacking>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Quando uma ovelha fosse pintada de vermelho por um gordinho, todas as tribos se uniriam. Mitologia que uniu as tribos Roneski, Skarios, Mautilos e Labminos em 360 d.C., quando uma ovelha pintada de vermelho por um gordinho marcaria a união."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Founder. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Mestres do Capitalismo",
+  "type": "Follower",
+  "uniques": [
+   "[+1 Gold] from [Market] buildings [in all cities]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "O Mosteiro Mercantil de São Sergez, famoso pelo sucesso comercial. Objetivo: lucro. Legacionismo é religião lusitana de foco no negócio; o compêndio cita Gustavo Gostoso como legacionista."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Follower. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Ultra Igreja",
+  "type": "Follower",
+  "uniques": [
+   "[+1 Culture] from [Temple] buildings [in all cities]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Igreja ultra-americana dos Ultra Estados. Igreja Ultra-Americana, vertente citada na Parte I e na Parte V do compêndio."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Follower. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Legacionismo",
+  "type": "Enhancer",
+  "uniques": [
+   "[+1 Faith] from [Temple] buildings [in all cities]"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Vertente religiosa legacionista da wiki. Religião lusitana de foco no negócio, ligada à Igreja Legacionista."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Enhancer. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ },
+ {
+  "name": "Alt for Norge",
+  "type": "Enhancer",
+  "uniques": [
+   "[+15]% Strength <when fighting in [Friendly Land] tiles>"
+  ],
+  "civilopediaText": [
+   {
+    "text": "Na lore",
+    "header": 2
+   },
+   {
+    "text": "Lema da Noruega eleitoral de Harold Stormson. Noruega, reino eleitoral de Harold Stormson, o Maior Corintiano."
+   },
+   {
+    "text": "Como jogar",
+    "header": 2
+   },
+   {
+    "text": "Crença do tipo Enhancer. Escolhe quando teu império já tem a estrutura que ela premia, senão vira só enfeite bonito na Civilopédia."
+   }
+  ]
+ }
+]

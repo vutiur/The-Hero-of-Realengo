@@ -1,0 +1,167 @@
+[
+ {
+  "name": "Route",
+  "description": "Liga nossa cidade à tua capital por estrada. A rua lendária começa com caminho aberto.",
+  "type": "Individual",
+  "influence": 40,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Mercantile": 1.5
+  }
+ },
+ {
+  "name": "Clear Barbarian Camp",
+  "description": "Limpa o acampamento bárbaro marcado. Nem toda facção menor da wiki é amiga.",
+  "type": "Individual",
+  "influence": 50,
+  "duration": 30,
+  "weightForCityStateType": {
+   "Militaristic": 2
+  }
+ },
+ {
+  "name": "Construct Wonder",
+  "description": "Constrói a maravilha [wonder]. Queremos ver a lenda de pé, não só no compêndio.",
+  "type": "Individual",
+  "influence": 60,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Cultured": 1.5
+  }
+ },
+ {
+  "name": "Connect Resource",
+  "description": "Conecta o recurso [tileResource] na tua rede. Lítio, café e fallout não se movem sozinhos.",
+  "type": "Individual",
+  "influence": 45,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Mercantile": 2
+  }
+ },
+ {
+  "name": "Acquire Great Person",
+  "description": "Traz um grande personagem do tipo [greatPerson]. A wiki coleciona nomes estranhos, queremos um deles.",
+  "type": "Individual",
+  "influence": 50,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Cultured": 1.5
+  }
+ },
+ {
+  "name": "Conquer City State",
+  "description": "Conquista a cidade-estado [cityState]. Guerra das Fronteiras em miniatura.",
+  "type": "Individual",
+  "influence": 70,
+  "duration": 40,
+  "weightForCityStateType": {
+   "Militaristic": 2,
+   "Hostile": 1.5
+  }
+ },
+ {
+  "name": "Find Player",
+  "description": "Encontra a civilização [civName]. O mapa é grande e a lore é maior.",
+  "type": "Individual",
+  "influence": 35,
+  "duration": 0,
+  "weightForCityStateType": {}
+ },
+ {
+  "name": "Find Natural Wonder",
+  "description": "Acha a maravilha natural [naturalWonder]. Torre, rua ou buraco sagrado, tanto faz.",
+  "type": "Individual",
+  "influence": 40,
+  "duration": 0,
+  "weightForCityStateType": {}
+ },
+ {
+  "name": "Give Gold",
+  "description": "Doa ouro pra nós. O Mosteiro Mercantil aprova.",
+  "type": "Individual",
+  "influence": 30,
+  "duration": 20,
+  "weightForCityStateType": {
+   "Mercantile": 1.5
+  }
+ },
+ {
+  "name": "Pledge to Protect",
+  "description": "Promete proteger nossa cidade. Aliança de verdade, não só verbete.",
+  "type": "Individual",
+  "influence": 35,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Friendly": 1.5
+  }
+ },
+ {
+  "name": "Contest Culture",
+  "description": "Vira a civilização que mais cresce em cultura. A Era dos Crias tá olhando.",
+  "type": "Global",
+  "influence": 55,
+  "duration": 30,
+  "weightForCityStateType": {
+   "Cultured": 2
+  }
+ },
+ {
+  "name": "Contest Faith",
+  "description": "Vira a civilização que mais cresce em fé. A rua da salvação não anda sozinha.",
+  "type": "Global",
+  "influence": 55,
+  "duration": 30,
+  "weightForCityStateType": {
+   "Religious": 2
+  }
+ },
+ {
+  "name": "Contest Technology",
+  "description": "Pesquisa mais tecnologias que todo mundo no prazo. Código Fonte ou nada.",
+  "type": "Global",
+  "influence": 55,
+  "duration": 30,
+  "weightForCityStateType": {
+   "Mercantile": 1.2
+  }
+ },
+ {
+  "name": "Invest",
+  "description": "Investe ouro em nós e ganha [50]% de influência extra. Negócio legacionista.",
+  "type": "Individual",
+  "influence": 40,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Mercantile": 2
+  }
+ },
+ {
+  "name": "Bully City State",
+  "description": "Exige tributo da cidade-estado [cityState]. Diplomacia do Conselho do Brasil.",
+  "type": "Individual",
+  "influence": 45,
+  "duration": 30,
+  "weightForCityStateType": {
+   "Hostile": 2
+  }
+ },
+ {
+  "name": "Denounce Civilization",
+  "description": "Denuncia quem nos intimidou. Que todas as 94 facções saibam.",
+  "type": "Individual",
+  "influence": 45,
+  "duration": 30,
+  "weightForCityStateType": {}
+ },
+ {
+  "name": "Spread Religion",
+  "description": "Espalha tua religião até nós. Salvacionismo, legacionismo ou o que tu fundou.",
+  "type": "Individual",
+  "influence": 50,
+  "duration": 0,
+  "weightForCityStateType": {
+   "Religious": 2
+  }
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "name": "Imperial de Realengo",
+  "preferredVictoryType": "Domination",
+  "priorities": {
+   "A Era dos Crias": 20,
+   "Batalha Gamer": 10
+  },
+  "civilopediaText": [
+   {
+    "text": "Impérios e reinos que marcham primeiro e negociam depois, no espírito de Realengo e do Império Romário."
+   }
+  ]
+ },
+ {
+  "name": "Sacro da Rua",
+  "preferredVictoryType": "Religious",
+  "priorities": {
+   "A Era dos Crias": 25
+  },
+  "civilopediaText": [
+   {
+    "text": "Igrejas e ordens da rua lendária, salvacionistas, legacionistas e ultra igrejas."
+   }
+  ]
+ },
+ {
+  "name": "Pirata do Conselho",
+  "preferredVictoryType": "Diplomatic",
+  "priorities": {
+   "Batalha Gamer": 15
+  },
+  "civilopediaText": [
+   {
+    "text": "Piratas, comandos e conselhos que vivem de saque, porto e acordo torto."
+   }
+  ]
+ },
+ {
+  "name": "Máquina de Voltzfield",
+  "preferredVictoryType": "Scientific",
+  "priorities": {
+   "Batalha Gamer": 25
+  },
+  "civilopediaText": [
+   {
+    "text": "Robôs, tecnocracias e laboratórios, de Bot Edison ao Chat GPT."
+   }
+  ]
+ },
+ {
+  "name": "Animal da Terra Bola",
+  "preferredVictoryType": "Domination",
+  "priorities": {
+   "A Era dos Crias": 20
+  },
+  "civilopediaText": [
+   {
+    "text": "Animais conscientes e divisões furry da Terra Bola."
+   }
+  ]
+ },
+ {
+  "name": "Empresa da Torre",
+  "preferredVictoryType": "Diplomatic",
+  "priorities": {
+   "Batalha Gamer": 20
+  },
+  "civilopediaText": [
+   {
+    "text": "Empresas e fábricas, Bora Baby, Ultra Fathers e Chumbo Labs."
+   }
+  ]
+ },
+ {
+  "name": "Cria da Batalha Gamer",
+  "preferredVictoryType": "Cultural",
+  "priorities": {
+   "Batalha Gamer": 30,
+   "A Era dos Crias": 15
+  },
+  "civilopediaText": [
+   {
+    "text": "Quem vive de torneio, arena e lenda, da Liga do Zap ao Coliseu da Gama."
+   }
+  ]
+ }
+]
